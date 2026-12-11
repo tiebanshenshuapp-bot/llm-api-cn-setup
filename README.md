@@ -66,7 +66,7 @@ export ANTHROPIC_SMALL_FAST_MODEL="gemini-3-5-flash-lite"
 
 注意：这里的 Base URL **不带** `/v1`，Claude Code 会自己拼 `/v1/messages`。
 
-PowderShell：
+PowerShell：
 
 ```powershell
 $env:ANTHROPIC_BASE_URL="https://tokenapix.com"
